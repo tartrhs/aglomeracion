@@ -21,7 +21,7 @@
             cursor: pointer;
         }
 
-        /* Estilo para popups */
+        
         .popup {
             font-family: Arial, sans-serif;
             font-size: 10pt;
@@ -35,7 +35,7 @@
             transform: translate(-50%, -50%);
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
             z-index: 1000;
-            display: none; /* Oculto por defecto */
+            display: none; 
         }
 
         .popup a {
@@ -57,11 +57,11 @@
             height: 100%;
             background: rgba(0, 0, 0, 0.5);
             z-index: 999;
-            display: none; /* Oculto por defecto */
+            display: none; 
         }
-        /* Estilo para el popup modal */
+        
         .modal {
-            display: none; /* Oculto por defecto */
+            display: none; 
             position: fixed;
             top: 50%;
             left: 50%;
@@ -99,7 +99,7 @@
             text-decoration: underline;
         }
 
-        /* Estilo para la superposición */
+        
         .overlay {
             display: none;
             position: fixed;
@@ -112,15 +112,15 @@
         }
         .header-right {
     text-align: right;
-    margin-top: 10px; /* Ajusta el espacio superior según sea necesario */
-    font-size: 9pt; /* Ajusta el tamaño del texto si lo prefieres */
-    font-style: italic; /* Opcional, para que se destaque más */
+    margin-top: 10px; 
+    font-size: 9pt; 
+    font-style: italic; 
 }
 
     </style>
     <script>
        function openPopup(albumLinks) {
-    // Abre una nueva ventana emergente con enlaces específicos del álbum
+    
     const popupWindow = window.open("", "Popup", "width=400,height=300");
     popupWindow.document.write(`
         <html>
@@ -172,7 +172,19 @@
         <p>
             <i>OUT NOW!</i>
          </p>
+<p>    
+            <b>tartrhs, rrooberto, & valentín muñoz</b> <i>veámonos mañana</i>  |  
+            <a onclick="openPopup([
 
+                {platform: 'bandcamp', url: 'https://aglomeracion.bandcamp.com/track/ve-monos-ma-ana'},
+                {platform: 'soundcloud', url: 'https://soundcloud.com/aglomeracion/veamonos-manana'},
+                {platform: 'spotify', url: 'https://open.spotify.com/intl-es/album/0VRtcvFpRsQGVAJaR3KifE?si=pL_DYt97Sze3ucOZ-01ycw&nd=1&dlsi=bc86ff365d804838'},
+                {platform: 'apple music', url: 'https://music.apple.com/cl/album/ve%C3%A1monos-ma%C3%B1ana-single/6836344547'},
+                {platform: 'youtube music', url: 'https://music.youtube.com/watch?v=JnPdK7ZSYiY'},
+                {platform: 'youtube videoclip', url: 'https://www.youtube.com/watch?v=EXSsnpz99Hs&feature=youtu.be'}
+                
+            ])">digital</a> 
+        </p>
          <p>    
             <b>tartrhs & arboretum</b> <i>orden imperial</i>  |  
             <a onclick="openPopup([
