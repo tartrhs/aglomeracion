@@ -34,10 +34,16 @@
     }
 
     
+    html, body {
+      height: 100%;
+      overflow: hidden;
+    }
+
     .pantalla {
       position: relative;
-      min-height: 100vh;
-      padding-top: 46vh;           
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
     }
 
     .titulo {
@@ -50,9 +56,30 @@
     .titulo p { margin: 0; font-size: inherit; font-weight: normal; }
     .titulo .diario { text-transform: uppercase; }
 
+    
+    main {
+      position: absolute;
+      top: 18vh;
+      bottom: 40px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      pointer-events: none;
+    }
+    .foto {
+      display: block;
+      max-width: min(600px, calc(100vw - 560px));
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
     .email {
       position: absolute;
-      top: 69vh;
+      top: 55vh;
       right: 115px;
       margin: 0;
       font-style: italic;
@@ -61,28 +88,25 @@
 
     nav {
       position: absolute;
-      top: calc(100vh - 115px);
+      bottom: 40px;
       left: 61px;
     }
     nav ul { list-style: none; margin: 0; padding: 0; }
     nav li { margin: 0 0 6px; }
 
-    .foto {
-      display: block;
-      width: 100%;
-      max-width: 600px;
-      height: auto;
-      margin: 0 auto 60px;
-    }
-
-    
+  
     @media (max-width: 768px) {
-      .pantalla { padding: 24px 20px; min-height: 0; }
-      .titulo, .email, nav { position: static; }
-      .titulo { margin-bottom: 32px; }
-      nav { margin: 32px 0 16px; }
-      .email { margin-bottom: 32px; }
-      .foto { margin-bottom: 0; }
+      .pantalla {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 24px 20px;
+      }
+      .titulo, .email, nav, main { position: static; }
+      main { flex: 1; min-height: 0; align-items: center; }
+      .foto { max-width: 100%; }
+      nav ul { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+      nav li { margin: 0; }
     }
   </style>
 </head>
