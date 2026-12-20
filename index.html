@@ -1,182 +1,119 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>aglomeración</title>
-  <link rel="icon" href="2227be0a48aaac4666974b2f3290fabad68640b5r1-600-400v2_128.jpg" type="image/x-icon" />
+  <meta name="description" content="aglomeración, early xxi century music, since 2018">
+  <link rel="icon" href="2227be0a48aaac4666974b2f3290fabad68640b5r1-600-400v2_128.jpg" type="image/jpeg">
   <style>
-    @font-face {
-      font-family: 'Edwardian';
-      src: url('https://raw.githubusercontent.com/tartrhs/aglomeracion/main/Edwardian.ttf') format('truetype');
-      font-style: normal;
-      font-weight: normal;
-    }
+    * { box-sizing: border-box; }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      font-size: 13px;
+    html, body {
       margin: 0;
       padding: 0;
-      text-align: center;
-      background-color: #fff;
+      background: #fff;
+      color: #000;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+      line-height: 1.3;
     }
 
     a {
+      color: #000;
       font-weight: bold;
-      color: black;
       text-decoration: none;
-      transition: color 0.2s ease-in-out;
     }
-
     a:hover,
-    a:focus {
-      color: #fff; 
-      text-decoration: none;
-      outline: none; 
+    a:focus-visible {
+      text-decoration: underline;
+    }
+    a:focus-visible {
+      outline: 1px dotted #000;
+      outline-offset: 2px;
     }
 
-    .edwardian {
-      font-family: 'Edwardian', Arial, sans-serif;
-      font-size: 1.6rem;
+    
+    .pantalla {
+      position: relative;
+      min-height: 100vh;
+      padding-top: 46vh;           
     }
 
-    .logo-imagen {
-      width: 50px;
-      margin: 0 auto;
+    .titulo {
+      position: absolute;
+      top: 40px;
+      left: 52px;
+      margin: 0;
+    }
+    .titulo h1,
+    .titulo p { margin: 0; font-size: inherit; font-weight: normal; }
+    .titulo .diario { text-transform: uppercase; }
+
+    .email {
+      position: absolute;
+      top: 69vh;
+      right: 115px;
+      margin: 0;
+      font-style: italic;
+    }
+    .email a { font-weight: normal; }
+
+    nav {
+      position: absolute;
+      top: calc(100vh - 115px);
+      left: 61px;
+    }
+    nav ul { list-style: none; margin: 0; padding: 0; }
+    nav li { margin: 0 0 6px; }
+
+    .foto {
       display: block;
-    }
-
-    img {
       width: 100%;
       max-width: 600px;
       height: auto;
-      margin: 20px auto;
-      display: block;
+      margin: 0 auto 60px;
     }
 
-    .contenido {
-      max-width: 90%;
-      margin: 0 auto 20px auto;
-      padding: 0 10px;
-    }
-
-    .texto-contenedor {
-      margin-top: 10px;
-    }
-
-    .email,
-    .derecha {
-      text-align: right;
-      margin: 0;
-      padding: 0 10px;
-    }
-
-    .email {
-      font-style: italic;
-    }
-
-    nav.enlaces {
-      text-align: left;
-      padding-left: 10px;
-    }
-
-    nav.enlaces a {
-      display: inline-block;
-      padding: 4px 0;
-    }
-
-    footer {
-      margin-top: 30px;
-    }
-
-    /* MEDIA QUERIES */
+    
     @media (max-width: 768px) {
-      body {
-        font-size: 12px;
-      }
-
-      .edwardian {
-        font-size: 1.4rem;
-      }
-
-      nav.enlaces {
-        text-align: center;
-        padding-left: 0;
-      }
-
-      nav.enlaces a {
-        display: block;
-        padding: 6px 0;
-      }
-
-      .email,
-      .derecha {
-        text-align: center;
-        padding: 5px 0;
-      }
-
-      .logo-imagen {
-        width: 40px;
-      }
-    }
-
-    @media (max-width: 480px) {
-      body {
-        font-size: 11.5px;
-      }
-
-      .edwardian {
-        font-size: 1.2rem;
-      }
-
-      .logo-imagen {
-        width: 35px;
-      }
-
-      img {
-        width: 90%;
-      }
+      .pantalla { padding: 24px 20px; min-height: 0; }
+      .titulo, .email, nav { position: static; }
+      .titulo { margin-bottom: 32px; }
+      nav { margin: 32px 0 16px; }
+      .email { margin-bottom: 32px; }
+      .foto { margin-bottom: 0; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <img class="logo-imagen" src="0036394745_20.jpg" alt="Logo" />
-    <div class="texto-contenedor">
-      <p class="edwardian">Early XXI Century Music</p>
+  <div class="pantalla">
+    <header class="titulo">
+      <h1>aglomeración, early xxi century music</h1>
       <p>since 2018</p>
-    </div>
-  </header>
+      <p><a class="diario" href="journal.html">diario / archivo</a></p>
+    </header>
 
-  <main class="contenido">
-    <nav class="enlaces">
-      <a href="catálogo.html">catálogo</a><br />
-      <a href="en vivo.html">en vivo</a><br />
-      <a href="enlaces.html">enlaces</a><br />
-      <a href="etc.html">etc</a>
-    </nav>
+    <main>
+      <img class="foto" src="IMG_7973.jpg" alt="medio pomelo sobre un plato">
+    </main>
 
-    <p class="derecha">
-      <a href="journal.html">diario/archivo</a>
-    </p>
     <p class="email">
       <a href="/cdn-cgi/l/email-protection" class="__cf_email__"
-        data-cfemail="ee8681828fae8f898281838b9c8f8d878180c0819c89">[email&#160;protected]</a>
+         data-cfemail="ee8681828fae8f898281838b9c8f8d878180c0819c89">[email&#160;protected]</a>
     </p>
-  </main>
-<p class="texto-final">
-       2026
-    </p>
-  
-  <footer>
-    <img src="IMG_7973.jpg" alt="" />
-  </footer>
+
+    <nav aria-label="secciones">
+      <ul>
+        <li><a href="cat%C3%A1logo.html">catálogo</a></li>
+        <li><a href="en%20vivo.html">en vivo</a></li>
+        <li><a href="enlaces.html">enlaces</a></li>
+        <li><a href="etc.html">etc</a></li>
+      </ul>
+    </nav>
+  </div>
 
   <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"c57112c0e5204737979226d1ebee216c","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
